@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flocko Review</title>
+<meta name="description" content="Le carnet de reviews d'albums de stickyjoe : catalogue MusicBrainz, notes sur 20 par morceau, favoris, classement.">
+<meta name="theme-color" content="#ffd93b">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="top"><h1>Flocko <span>Review</span></h1><div class="count" id="count"></div></div>
+  <nav id="nav">
+    <a href="#catalogue">Catalogue</a><a href="#journal">Journal</a><a href="#classement">Classement</a><a href="#a-ecouter">À écouter</a><a href="#favoris">Sons ★</a>
+  </nav>
+</header>
+<main id="main"><p class="note">Chargement…</p></main>
+
+<div id="sheet" role="dialog" aria-modal="true" aria-label="Review d'album">
+  <div class="shead">
+    <button id="close">← Retour</button><span class="sp"></span>
+    <button id="cp" class="copy">Copier le bloc</button>
+  </div>
+  <div class="sbody" id="sbody"></div>
+</div>
+<div id="toast"></div>
+<input type="file" id="impfile" accept=".json,application/json" hidden>
+<script src="app.js"></script>
+</body>
+</html>

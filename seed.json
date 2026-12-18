@@ -1,0 +1,1686 @@
+[
+{
+"id": "imp_01_chromakopia",
+"title": "CHROMAKOPIA",
+"artist": "Tyler, The Creator",
+"status": "reviewee",
+"propose": "",
+"sortie": "",
+"infos": "",
+"avis": "",
+"tracks": [
+{
+"name": "Like Him",
+"note": 18.0,
+"nn": false,
+"fav": true,
+"com": ""
+},
+{
+"name": "Noid",
+"note": 17.0,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 14.6,
+"exact": null,
+"rank": 1
+},
+"createdAt": 1794661200000,
+"reviewedAt": 1794661200000,
+"updatedAt": 1794661200000,
+"mbid": null
+},
+{
+"id": "imp_02_heaven_or_las_vegas",
+"title": "Heaven or Las Vegas",
+"artist": "Cocteau Twins",
+"status": "reviewee",
+"propose": "",
+"sortie": "",
+"infos": "",
+"avis": "",
+"tracks": [
+{
+"name": "Frou-Frou Foxes in Midsummer Fires",
+"note": 19.0,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 16.7,
+"exact": null,
+"rank": 2
+},
+"createdAt": 1794664800000,
+"reviewedAt": 1794664800000,
+"updatedAt": 1794664800000,
+"mbid": null
+},
+{
+"id": "imp_03_the_degrader",
+"title": "The Degrader",
+"artist": "Nevis Taiga",
+"status": "reviewee",
+"propose": "",
+"sortie": "",
+"infos": "",
+"avis": "",
+"tracks": [
+{
+"name": "Two Tons of Cocaine",
+"note": 16.5,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 13.3,
+"exact": null,
+"rank": 3
+},
+"createdAt": 1794668400000,
+"reviewedAt": 1794668400000,
+"updatedAt": 1794668400000,
+"mbid": null
+},
+{
+"id": "imp_04_stared_at_from_a_distance",
+"title": "Stared at from a Distance",
+"artist": "Feldup",
+"status": "reviewee",
+"propose": "",
+"sortie": "",
+"infos": "",
+"avis": "",
+"tracks": [
+{
+"name": "Death of an Illusion",
+"note": 17.0,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 15.0,
+"exact": null,
+"rank": 4
+},
+"createdAt": 1794672000000,
+"reviewedAt": 1794672000000,
+"updatedAt": 1794672000000,
+"mbid": null
+},
+{
+"id": "imp_05_floral_green",
+"title": "Floral Green",
+"artist": "Title Fight",
+"status": "reviewee",
+"propose": "",
+"sortie": "",
+"infos": "",
+"avis": "",
+"tracks": [
+{
+"name": "Head in the Ceiling Fan",
+"note": 17.0,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 14.5,
+"exact": null,
+"rank": 5
+},
+"createdAt": 1794675600000,
+"reviewedAt": 1794675600000,
+"updatedAt": 1794675600000,
+"mbid": null
+},
+{
+"id": "imp_06_you_d_prefer_an_astronaut",
+"title": "You'd Prefer an Astronaut",
+"artist": "Hum",
+"status": "reviewee",
+"propose": "",
+"sortie": "",
+"infos": "",
+"avis": "",
+"tracks": [
+{
+"name": "I Hate It Too",
+"note": 17.0,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 14.8,
+"exact": null,
+"rank": 6
+},
+"createdAt": 1794679200000,
+"reviewedAt": 1794679200000,
+"updatedAt": 1794679200000,
+"mbid": null
+},
+{
+"id": "imp_07_addictocrate",
+"title": "Addictocrate",
+"artist": "Loïc Nottet",
+"status": "reviewee",
+"propose": "",
+"sortie": "",
+"infos": "",
+"avis": "",
+"tracks": [
+{
+"name": "Perfection?",
+"note": 20.0,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 9.5,
+"exact": null,
+"rank": 7
+},
+"createdAt": 1794682800000,
+"reviewedAt": 1794682800000,
+"updatedAt": 1794682800000,
+"mbid": null
+},
+{
+"id": "imp_08_glokk_files",
+"title": "Glokk Files",
+"artist": "Glokk40Spaz",
+"status": "reviewee",
+"propose": "",
+"sortie": "",
+"infos": "",
+"avis": "",
+"tracks": [
+{
+"name": "Come Catch Me",
+"note": 17.5,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 15.9,
+"exact": null,
+"rank": 8
+},
+"createdAt": 1794686400000,
+"reviewedAt": 1794686400000,
+"updatedAt": 1794686400000,
+"mbid": null
+},
+{
+"id": "imp_09_alfredo",
+"title": "Alfredo",
+"artist": "Freddie Gibbs",
+"status": "reviewee",
+"propose": "",
+"sortie": "",
+"infos": "",
+"avis": "",
+"tracks": [
+{
+"name": "Scottie Beam",
+"note": 16.5,
+"nn": false,
+"fav": true,
+"com": ""
+},
+{
+"name": "Skinny Suge",
+"note": 16.5,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 15.1,
+"exact": null,
+"rank": 9
+},
+"createdAt": 1794690000000,
+"reviewedAt": 1794690000000,
+"updatedAt": 1794690000000,
+"mbid": null
+},
+{
+"id": "imp_10_the_now_now_and_never",
+"title": "the now now and never",
+"artist": "what is your name?",
+"status": "reviewee",
+"propose": "",
+"sortie": "",
+"infos": "",
+"avis": "",
+"tracks": [
+{
+"name": "that unrequited feeling",
+"note": 18.0,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 16.2,
+"exact": null,
+"rank": 10
+},
+"createdAt": 1794693600000,
+"reviewedAt": 1794693600000,
+"updatedAt": 1794693600000,
+"mbid": null
+},
+{
+"id": "imp_11_windswept_adan",
+"title": "Windswept Adan",
+"artist": "Ichiko Aoba",
+"status": "reviewee",
+"propose": "",
+"sortie": "",
+"infos": "",
+"avis": "",
+"tracks": [
+{
+"name": "Sagu Palm's Song",
+"note": 17.0,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 15.5,
+"exact": null,
+"rank": 11
+},
+"createdAt": 1794697200000,
+"reviewedAt": 1794697200000,
+"updatedAt": 1794697200000,
+"mbid": null
+},
+{
+"id": "imp_12_towards_happiness",
+"title": "Towards Happiness",
+"artist": "Feldup",
+"status": "reviewee",
+"propose": "",
+"sortie": "",
+"infos": "",
+"avis": "",
+"tracks": [
+{
+"name": "Unusual Order",
+"note": 17.0,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 15.3,
+"exact": null,
+"rank": 12
+},
+"createdAt": 1794700800000,
+"reviewedAt": 1794700800000,
+"updatedAt": 1794700800000,
+"mbid": null
+},
+{
+"id": "imp_13_exist",
+"title": "Exist",
+"artist": "Golden Format",
+"status": "reviewee",
+"propose": "",
+"sortie": "",
+"infos": "",
+"avis": "",
+"tracks": [
+{
+"name": "Exist",
+"note": 16.0,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 14.9,
+"exact": null,
+"rank": 13
+},
+"createdAt": 1794704400000,
+"reviewedAt": 1794704400000,
+"updatedAt": 1794704400000,
+"mbid": null
+},
+{
+"id": "imp_14_rage_against_the_machine",
+"title": "Rage Against the Machine",
+"artist": "Rage Against the Machine",
+"status": "reviewee",
+"propose": "",
+"sortie": "",
+"infos": "",
+"avis": "",
+"tracks": [
+{
+"name": "Township Rebellion",
+"note": 14.5,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 13.4,
+"exact": null,
+"rank": 14
+},
+"createdAt": 1794708000000,
+"reviewedAt": 1794708000000,
+"updatedAt": 1794708000000,
+"mbid": null
+},
+{
+"id": "imp_15_vespertine",
+"title": "Vespertine",
+"artist": "Björk",
+"status": "reviewee",
+"propose": "",
+"sortie": "",
+"infos": "",
+"avis": "",
+"tracks": [
+{
+"name": "Pagan Poetry",
+"note": 19.0,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 15.8,
+"exact": null,
+"rank": 15
+},
+"createdAt": 1794711600000,
+"reviewedAt": 1794711600000,
+"updatedAt": 1794711600000,
+"mbid": null
+},
+{
+"id": "imp_16_hyperview",
+"title": "Hyperview",
+"artist": "Title Fight",
+"status": "reviewee",
+"propose": "",
+"sortie": "",
+"infos": "",
+"avis": "",
+"tracks": [
+{
+"name": "Your Pain Is Mine Now",
+"note": 18.0,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 15.3,
+"exact": null,
+"rank": 16
+},
+"createdAt": 1794715200000,
+"reviewedAt": 1794715200000,
+"updatedAt": 1794715200000,
+"mbid": null
+},
+{
+"id": "imp_17_uchu_nippon_setagaya",
+"title": "Uchu Nippon Setagaya",
+"artist": "Fishmans",
+"status": "reviewee",
+"propose": "",
+"sortie": "",
+"infos": "",
+"avis": "",
+"tracks": [
+{
+"name": "Daydream",
+"note": 19.0,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 16.3,
+"exact": null,
+"rank": 17
+},
+"createdAt": 1794718800000,
+"reviewedAt": 1794718800000,
+"updatedAt": 1794718800000,
+"mbid": null
+},
+{
+"id": "imp_18_a_lonely_sinner",
+"title": "A Lonely Sinner",
+"artist": "samlrc",
+"status": "reviewee",
+"propose": "",
+"sortie": "",
+"infos": "",
+"avis": "",
+"tracks": [
+{
+"name": "Sheep Theme",
+"note": 16.5,
+"nn": false,
+"fav": true,
+"com": ""
+},
+{
+"name": "For M,",
+"note": 17.0,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 15.7,
+"exact": null,
+"rank": 18
+},
+"createdAt": 1794722400000,
+"reviewedAt": 1794722400000,
+"updatedAt": 1794722400000,
+"mbid": null
+},
+{
+"id": "imp_19_flora_maniia",
+"title": "flora maniia",
+"artist": "Temachii",
+"status": "reviewee",
+"propose": "",
+"sortie": "",
+"infos": "",
+"avis": "",
+"tracks": [
+{
+"name": "(prey)",
+"note": 17.0,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 15.9,
+"exact": null,
+"rank": 19
+},
+"createdAt": 1794726000000,
+"reviewedAt": 1794726000000,
+"updatedAt": 1794726000000,
+"mbid": null
+},
+{
+"id": "imp_20_the_campfire_headphase",
+"title": "The Campfire Headphase",
+"artist": "Boards of Canada",
+"status": "reviewee",
+"propose": "",
+"sortie": "",
+"infos": "",
+"avis": "",
+"tracks": [
+{
+"name": "Dayvan Cowboy",
+"note": 16.0,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 15.1,
+"exact": 15.115,
+"rank": 20
+},
+"createdAt": 1794729600000,
+"reviewedAt": 1794729600000,
+"updatedAt": 1794729600000,
+"mbid": null
+},
+{
+"id": "imp_21_poster_child",
+"title": "Poster Child",
+"artist": "Khantrast",
+"status": "reviewee",
+"propose": "",
+"sortie": "21/08/2026",
+"infos": "21/08/2026",
+"avis": "",
+"tracks": [],
+"imp": {
+"round": 12.2,
+"exact": null,
+"rank": 21
+},
+"createdAt": 1794733200000,
+"reviewedAt": 1794733200000,
+"updatedAt": 1794733200000,
+"mbid": null
+},
+{
+"id": "imp_22_let_s_start_here",
+"title": "Let's Start Here.",
+"artist": "Lil Yachty",
+"status": "reviewee",
+"propose": "",
+"sortie": "27/01/2023",
+"infos": "27/01/2023",
+"avis": "",
+"tracks": [
+{
+"name": "I've Officially Lost Vision",
+"note": 17.0,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 15.1,
+"exact": 15.115,
+"rank": 22
+},
+"createdAt": 1794736800000,
+"reviewedAt": 1794736800000,
+"updatedAt": 1794736800000,
+"mbid": null
+},
+{
+"id": "imp_23_live_love_a_ap",
+"title": "LIVE.LOVE.A$AP",
+"artist": "A$AP Rocky",
+"status": "reviewee",
+"propose": "",
+"sortie": "31/10/2011",
+"infos": "31/10/2011, mixtape",
+"avis": "",
+"tracks": [
+{
+"name": "Brand New Guy",
+"note": 17.5,
+"nn": false,
+"fav": true,
+"com": ""
+},
+{
+"name": "Get Lit",
+"note": 16.5,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 15.5,
+"exact": null,
+"rank": 23
+},
+"createdAt": 1794740400000,
+"reviewedAt": 1794740400000,
+"updatedAt": 1794740400000,
+"mbid": null
+},
+{
+"id": "imp_24_chillco",
+"title": "chillco",
+"artist": "blgtz",
+"status": "reviewee",
+"propose": "",
+"sortie": "sortie originale 14/05/2003",
+"infos": "sortie originale 14/05/2003, réédition streaming 2020",
+"avis": "",
+"tracks": [
+{
+"name": "Tuning - in April",
+"note": 16.0,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 15.2,
+"exact": 15.167,
+"rank": 24
+},
+"createdAt": 1794744000000,
+"reviewedAt": 1794744000000,
+"updatedAt": 1794744000000,
+"mbid": null
+},
+{
+"id": "imp_25_and_so_it_goes_ep",
+"title": "And so it goes… (EP)",
+"artist": "Liana Flores",
+"status": "reviewee",
+"propose": "",
+"sortie": "04/09/2026",
+"infos": "04/09/2026",
+"avis": "",
+"tracks": [
+{
+"name": "So mysterious",
+"note": 17.0,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 15.9,
+"exact": 15.917,
+"rank": 25
+},
+"createdAt": 1794747600000,
+"reviewedAt": 1794747600000,
+"updatedAt": 1794747600000,
+"mbid": null
+},
+{
+"id": "imp_26_someone_you_can_believe_in",
+"title": "Someone You Can Believe In",
+"artist": "Arlie",
+"status": "reviewee",
+"propose": "",
+"sortie": "12/12/2025",
+"infos": "12/12/2025, 27 titres dont 14 notés (interludes non notés)",
+"avis": "",
+"tracks": [
+{
+"name": "ley lines",
+"note": 16.5,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 14.9,
+"exact": 14.857,
+"rank": 26
+},
+"createdAt": 1794751200000,
+"reviewedAt": 1794751200000,
+"updatedAt": 1794751200000,
+"mbid": null
+},
+{
+"id": "imp_27_return_to_wherever",
+"title": "Return to Wherever",
+"artist": "TWRP",
+"status": "reviewee",
+"propose": "",
+"sortie": "11/07/2019",
+"infos": "11/07/2019",
+"avis": "",
+"tracks": [
+{
+"name": "Typhoon Turnpike",
+"note": 16.0,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 14.6,
+"exact": 14.643,
+"rank": 27
+},
+"createdAt": 1794754800000,
+"reviewedAt": 1794754800000,
+"updatedAt": 1794754800000,
+"mbid": null
+},
+{
+"id": "imp_28_fanfare",
+"title": "Fanfare",
+"artist": "Advantage Lucy",
+"status": "reviewee",
+"propose": "",
+"sortie": "12/05/1999",
+"infos": "12/05/1999, 10 titres",
+"avis": "",
+"tracks": [
+{
+"name": "So",
+"note": 18.0,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 15.7,
+"exact": 15.7,
+"rank": 28
+},
+"createdAt": 1794758400000,
+"reviewedAt": 1794758400000,
+"updatedAt": 1794758400000,
+"mbid": null
+},
+{
+"id": "imp_29_vol_ii",
+"title": "Vol.II",
+"artist": "Angine de Poitrine",
+"status": "reviewee",
+"propose": "",
+"sortie": "03/04/2026",
+"infos": "03/04/2026",
+"avis": "",
+"tracks": [
+{
+"name": "Utzp",
+"note": 16.5,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 15.3,
+"exact": 15.333,
+"rank": 29
+},
+"createdAt": 1794762000000,
+"reviewedAt": 1794762000000,
+"updatedAt": 1794762000000,
+"mbid": null
+},
+{
+"id": "imp_30_shouso_strip_winning_strip",
+"title": "Shouso Strip -Winning Strip-",
+"artist": "Sheena Ringo",
+"status": "reviewee",
+"propose": "",
+"sortie": "31/03/2000",
+"infos": "31/03/2000",
+"avis": "",
+"tracks": [
+{
+"name": "Yokushitsu (titre 2)",
+"note": 18.0,
+"nn": false,
+"fav": true,
+"com": ""
+},
+{
+"name": "Honnou (titre 12)",
+"note": 17.5,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 15.8,
+"exact": 15.808,
+"rank": 30
+},
+"createdAt": 1794765600000,
+"reviewedAt": 1794765600000,
+"updatedAt": 1794765600000,
+"mbid": null
+},
+{
+"id": "imp_31_two_star_the_dream_police",
+"title": "Two Star & The Dream Police",
+"artist": "Mk.gee",
+"status": "reviewee",
+"propose": "",
+"sortie": "09/02/2024",
+"infos": "09/02/2024",
+"avis": "",
+"tracks": [
+{
+"name": "Alesis",
+"note": 15.0,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 14.4,
+"exact": 14.417,
+"rank": 31
+},
+"createdAt": 1794769200000,
+"reviewedAt": 1794769200000,
+"updatedAt": 1794769200000,
+"mbid": null
+},
+{
+"id": "imp_32_merveilles",
+"title": "merveilles",
+"artist": "MALICE MIZER",
+"status": "reviewee",
+"propose": "",
+"sortie": "18/03/1998",
+"infos": "18/03/1998",
+"avis": "",
+"tracks": [
+{
+"name": "Aegean",
+"note": 18.0,
+"nn": false,
+"fav": true,
+"com": ""
+},
+{
+"name": "au revoir",
+"note": 17.5,
+"nn": false,
+"fav": true,
+"com": ""
+},
+{
+"name": "Bel Air",
+"note": 17.0,
+"nn": false,
+"fav": true,
+"com": ""
+},
+{
+"name": "Gekka no Yasoukyoku",
+"note": 17.0,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 16.4,
+"exact": 16.409,
+"rank": 32
+},
+"createdAt": 1794772800000,
+"reviewedAt": 1794772800000,
+"updatedAt": 1794772800000,
+"mbid": null
+},
+{
+"id": "imp_33_souvlaki",
+"title": "Souvlaki",
+"artist": "Slowdive",
+"status": "reviewee",
+"propose": "",
+"sortie": "01/06/1993",
+"infos": "01/06/1993",
+"avis": "",
+"tracks": [
+{
+"name": "Sing",
+"note": 17.0,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 15.9,
+"exact": 15.9,
+"rank": 33
+},
+"createdAt": 1794776400000,
+"reviewedAt": 1794776400000,
+"updatedAt": 1794776400000,
+"mbid": null
+},
+{
+"id": "imp_34_racing_mount_pleasant",
+"title": "Racing Mount Pleasant",
+"artist": "Racing Mount Pleasant",
+"status": "reviewee",
+"propose": "",
+"sortie": "15/08/2025",
+"infos": "15/08/2025, 13 titres (titre 11 non noté)",
+"avis": "",
+"tracks": [
+{
+"name": "Emily",
+"note": 16.5,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 15.3,
+"exact": 15.292,
+"rank": 34
+},
+"createdAt": 1794780000000,
+"reviewedAt": 1794780000000,
+"updatedAt": 1794780000000,
+"mbid": null
+},
+{
+"id": "imp_35_98_12_28_otokotachi_no_wakare_",
+"title": "98.12.28 男達の別れ (Otokotachi no Wakare), live",
+"artist": "Fishmans",
+"status": "reviewee",
+"propose": "",
+"sortie": "29/09/1999",
+"infos": "29/09/1999, 14 titres",
+"avis": "",
+"tracks": [],
+"imp": {
+"round": 15.8,
+"exact": 15.786,
+"rank": 35
+},
+"createdAt": 1794783600000,
+"reviewedAt": 1794783600000,
+"updatedAt": 1794783600000,
+"mbid": null
+},
+{
+"id": "imp_36_1_daiissyuu",
+"title": "第1集 (Daiissyuu)",
+"artist": "Wagatsuma",
+"status": "reviewee",
+"propose": "",
+"sortie": "31/03/2021",
+"infos": "31/03/2021, 9 titres",
+"avis": "",
+"tracks": [
+{
+"name": "スローダウン (Slow Dawn)",
+"note": 16.0,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 15.1,
+"exact": 15.056,
+"rank": 36
+},
+"createdAt": 1794787200000,
+"reviewedAt": 1794787200000,
+"updatedAt": 1794787200000,
+"mbid": null
+},
+{
+"id": "imp_37_bite_me",
+"title": "Bite Me",
+"artist": "Reneé Rapp",
+"status": "reviewee",
+"propose": "",
+"sortie": "01/08/2025",
+"infos": "01/08/2025, 12 titres",
+"avis": "",
+"tracks": [
+{
+"name": "Kiss It Kiss It",
+"note": 14.0,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 13.4,
+"exact": 13.375,
+"rank": 37
+},
+"createdAt": 1794790800000,
+"reviewedAt": 1794790800000,
+"updatedAt": 1794790800000,
+"mbid": null
+},
+{
+"id": "imp_38_intense",
+"title": "Intense",
+"artist": "Laylow",
+"status": "reviewee",
+"propose": "",
+"sortie": "04/12/2026",
+"infos": "04/12/2026, 18 titres (titre 17 non noté)",
+"avis": "",
+"tracks": [
+{
+"name": "Intense",
+"note": 16.0,
+"nn": false,
+"fav": true,
+"com": ""
+},
+{
+"name": "Les Ailes",
+"note": 16.5,
+"nn": false,
+"fav": true,
+"com": ""
+},
+{
+"name": "Wata",
+"note": 15.5,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 14.7,
+"exact": 14.706,
+"rank": 38
+},
+"createdAt": 1794794400000,
+"reviewedAt": 1794794400000,
+"updatedAt": 1794794400000,
+"mbid": null
+},
+{
+"id": "imp_39_pylon",
+"title": "Pylon",
+"artist": "beabadoobee",
+"status": "reviewee",
+"propose": "",
+"sortie": "18/09/2026",
+"infos": "18/09/2026, 14 titres",
+"avis": "",
+"tracks": [
+{
+"name": "Sun Has Set",
+"note": 16.0,
+"nn": false,
+"fav": true,
+"com": ""
+},
+{
+"name": "Satellite",
+"note": 15.75,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 14.9,
+"exact": 14.911,
+"rank": 39
+},
+"createdAt": 1794798000000,
+"reviewedAt": 1794798000000,
+"updatedAt": 1794798000000,
+"mbid": null
+},
+{
+"id": "imp_40_lateralus",
+"title": "Lateralus",
+"artist": "Tool",
+"status": "reviewee",
+"propose": "",
+"sortie": "15/05/2001",
+"infos": "15/05/2001, 13 titres (2, 4 et 13 non notés)",
+"avis": "",
+"tracks": [
+{
+"name": "Parabola",
+"note": 16.0,
+"nn": false,
+"fav": true,
+"com": ""
+},
+{
+"name": "Reflection",
+"note": 16.0,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 14.7,
+"exact": 14.65,
+"rank": 40
+},
+"createdAt": 1794801600000,
+"reviewedAt": 1794801600000,
+"updatedAt": 1794801600000,
+"mbid": null
+},
+{
+"id": "imp_41_melt",
+"title": "Melt",
+"artist": "Not for Radio",
+"status": "reviewee",
+"propose": "",
+"sortie": "10/10/2025",
+"infos": "10/10/2025, 10 titres",
+"avis": "",
+"tracks": [
+{
+"name": "Vueltas",
+"note": 17.0,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 15.5,
+"exact": 15.525,
+"rank": 41
+},
+"createdAt": 1794805200000,
+"reviewedAt": 1794805200000,
+"updatedAt": 1794805200000,
+"mbid": null
+},
+{
+"id": "imp_42_greatest_lovesongs_vol_666",
+"title": "Greatest Lovesongs Vol. 666",
+"artist": "HIM",
+"status": "reviewee",
+"propose": "",
+"sortie": "03/11/1997",
+"infos": "03/11/1997, 10 titres (titre caché 10 non noté)",
+"avis": "",
+"tracks": [
+{
+"name": "The Beginning of the End",
+"note": 16.0,
+"nn": false,
+"fav": true,
+"com": ""
+},
+{
+"name": "When Love and Death Embrace",
+"note": 16.0,
+"nn": false,
+"fav": true,
+"com": ""
+},
+{
+"name": "For You",
+"note": 15.5,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 14.9,
+"exact": 14.944,
+"rank": 42
+},
+"createdAt": 1794808800000,
+"reviewedAt": 1794808800000,
+"updatedAt": 1794808800000,
+"mbid": null
+},
+{
+"id": "imp_43_goodbye_private_life",
+"title": "Goodbye Private Life",
+"artist": "The Kiss Offs",
+"status": "reviewee",
+"propose": "",
+"sortie": "février 1999 (streaming 2005)",
+"infos": "février 1999 (streaming 2005), 16 titres dont 14 notés (1 et 16 non notés)",
+"avis": "",
+"tracks": [],
+"imp": {
+"round": 14.5,
+"exact": 14.536,
+"rank": 43
+},
+"createdAt": 1794812400000,
+"reviewedAt": 1794812400000,
+"updatedAt": 1794812400000,
+"mbid": null
+},
+{
+"id": "imp_44_diamond_eyes",
+"title": "Diamond Eyes",
+"artist": "Deftones",
+"status": "reviewee",
+"propose": "",
+"sortie": "04/05/2010",
+"infos": "04/05/2010, 11 titres",
+"avis": "",
+"tracks": [
+{
+"name": "Diamond Eyes",
+"note": 16.75,
+"nn": false,
+"fav": true,
+"com": ""
+},
+{
+"name": "Beauty School",
+"note": 17.5,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 15.8,
+"exact": 15.75,
+"rank": 44
+},
+"createdAt": 1794816000000,
+"reviewedAt": 1794816000000,
+"updatedAt": 1794816000000,
+"mbid": null
+},
+{
+"id": "imp_45_13",
+"title": "13",
+"artist": "Sonotanotanpenz",
+"status": "reviewee",
+"propose": "",
+"sortie": "18/02/2015 (réédition Mascarpone Discos 20/12/2024)",
+"infos": "18/02/2015 (réédition Mascarpone Discos 20/12/2024), 13 titres (titre 1 non noté)",
+"avis": "",
+"tracks": [
+{
+"name": "工場 (Koujou)",
+"note": 15.0,
+"nn": false,
+"fav": true,
+"com": ""
+},
+{
+"name": "血が止まらない (Chi Ga Tomaranai)",
+"note": 15.0,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 14.1,
+"exact": 14.083,
+"rank": 45
+},
+"createdAt": 1794819600000,
+"reviewedAt": 1794819600000,
+"updatedAt": 1794819600000,
+"mbid": null
+},
+{
+"id": "imp_46_origin_of_symmetry",
+"title": "Origin of Symmetry",
+"artist": "Muse",
+"status": "reviewee",
+"propose": "",
+"sortie": "18/06/2001",
+"infos": "18/06/2001, 12 titres",
+"avis": "",
+"tracks": [
+{
+"name": "New Born",
+"note": 16.5,
+"nn": false,
+"fav": true,
+"com": ""
+},
+{
+"name": "Space Dementia",
+"note": 17.5,
+"nn": false,
+"fav": true,
+"com": ""
+},
+{
+"name": "Darkshines",
+"note": 17.0,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 15.8,
+"exact": 15.8125,
+"rank": 46
+},
+"createdAt": 1794823200000,
+"reviewedAt": 1794823200000,
+"updatedAt": 1794823200000,
+"mbid": null
+},
+{
+"id": "imp_47_snow_angel",
+"title": "Snow Angel",
+"artist": "Reneé Rapp",
+"status": "reviewee",
+"propose": "@mclavraiequeen",
+"sortie": "18/08/2023",
+"infos": "18/08/2023, 12 titres",
+"avis": "",
+"tracks": [
+{
+"name": "I Wish",
+"note": 15.5,
+"nn": false,
+"fav": true,
+"com": ""
+},
+{
+"name": "Willow",
+"note": 15.5,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 14.3,
+"exact": 14.25,
+"rank": 47
+},
+"createdAt": 1797163247000,
+"reviewedAt": 1797163247000,
+"updatedAt": 1797163247000,
+"mbid": null
+},
+{
+"id": "imp_48_peeping_tom",
+"title": "Peeping Tom",
+"artist": "Peeping Tom",
+"status": "reviewee",
+"propose": "@no_idea_of_pseudo",
+"sortie": "30/05/2006",
+"infos": "30/05/2006, 11 titres",
+"avis": "",
+"tracks": [
+{
+"name": "Your Neighborhood Spaceman",
+"note": 16.0,
+"nn": false,
+"fav": true,
+"com": ""
+},
+{
+"name": "Caipirinha",
+"note": 16.5,
+"nn": false,
+"fav": true,
+"com": ""
+},
+{
+"name": "We're Not Alone (Remix)",
+"note": 16.0,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 14.8,
+"exact": 14.773,
+"rank": 48
+},
+"createdAt": 1797163248000,
+"reviewedAt": 1797163248000,
+"updatedAt": 1797163248000,
+"mbid": null
+},
+{
+"id": "imp_49_disintegration",
+"title": "Disintegration",
+"artist": "The Cure",
+"status": "reviewee",
+"propose": "@roomanea",
+"sortie": "02/05/1989",
+"infos": "02/05/1989, 12 titres",
+"avis": "",
+"tracks": [
+{
+"name": "The Same Deep Water as You",
+"note": 20.0,
+"nn": false,
+"fav": true,
+"com": "étoile spéciale"
+},
+{
+"name": "Fascination Street",
+"note": 17.5,
+"nn": false,
+"fav": true,
+"com": ""
+},
+{
+"name": "Last Dance",
+"note": 17.0,
+"nn": false,
+"fav": true,
+"com": ""
+},
+{
+"name": "Lovesong",
+"note": 16.75,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 16.4,
+"exact": 16.4375,
+"rank": 49
+},
+"createdAt": 1797249649000,
+"reviewedAt": 1797249649000,
+"updatedAt": 1797249649000,
+"mbid": null
+},
+{
+"id": "imp_50_voyage_sans_retour",
+"title": "Voyage sans retour",
+"artist": "MALICE MIZER",
+"status": "reviewee",
+"propose": "@agisa0073",
+"sortie": "09/06/1996",
+"infos": "09/06/1996, 10 titres (titre 1 non noté)",
+"avis": "",
+"tracks": [
+{
+"name": "premier amour",
+"note": 17.0,
+"nn": false,
+"fav": true,
+"com": ""
+},
+{
+"name": "claire ~Tsuki no Shirabe~",
+"note": 17.5,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 16.1,
+"exact": 16.056,
+"rank": 50
+},
+"createdAt": 1797422450000,
+"reviewedAt": 1797422450000,
+"updatedAt": 1797422450000,
+"mbid": null
+},
+{
+"id": "imp_51_sci_fi_crimes",
+"title": "Sci-Fi Crimes",
+"artist": "Chevelle",
+"status": "reviewee",
+"propose": "Samuel",
+"sortie": "31/08/2009 (1er sept. aux US)",
+"infos": "31/08/2009 (1er sept. aux US), 11 titres (titre 9 non noté)",
+"avis": "",
+"tracks": [
+{
+"name": "Sleep Apnea",
+"note": 16.0,
+"nn": false,
+"fav": true,
+"com": ""
+},
+{
+"name": "Letter from a Thief",
+"note": 16.0,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 15.1,
+"exact": 15.075,
+"rank": 51
+},
+"createdAt": 1797422451000,
+"reviewedAt": 1797422451000,
+"updatedAt": 1797422451000,
+"mbid": null
+},
+{
+"id": "imp_52_the_star_factory_ep",
+"title": "the star factory (EP)",
+"artist": "ivri",
+"status": "reviewee",
+"propose": "@tim0lfg",
+"sortie": "2023 (jour exact non trouvé)",
+"infos": "2023 (jour exact non trouvé), 8 titres",
+"avis": "",
+"tracks": [
+{
+"name": "inversion",
+"note": 15.75,
+"nn": false,
+"fav": true,
+"com": ""
+},
+{
+"name": "owls eye",
+"note": 15.75,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 15.1,
+"exact": 15.0625,
+"rank": 52
+},
+"createdAt": 1797508852000,
+"reviewedAt": 1797508852000,
+"updatedAt": 1797508852000,
+"mbid": null
+},
+{
+"id": "imp_53_jikan",
+"title": "時間 (Jikan)",
+"artist": "betcover!!",
+"status": "reviewee",
+"propose": "@milo.nvrr",
+"sortie": "25/08/2021",
+"infos": "25/08/2021, 10 titres",
+"avis": "",
+"tracks": [
+{
+"name": "二限の窓 (Nigen no Mado)",
+"note": 17.0,
+"nn": false,
+"fav": true,
+"com": ""
+},
+{
+"name": "piano",
+"note": 17.0,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 15.8,
+"exact": 15.825,
+"rank": 53
+},
+"createdAt": 1797508853000,
+"reviewedAt": 1797508853000,
+"updatedAt": 1797508853000,
+"mbid": null
+},
+{
+"id": "imp_54_vanille_fraise",
+"title": "Vanille Fraise",
+"artist": "nelick",
+"status": "reviewee",
+"propose": "@nolanthebanane",
+"sortie": "14/10/2022",
+"infos": "14/10/2022, 9 titres (titre 8 non noté)",
+"avis": "",
+"tracks": [
+{
+"name": "elle danse toute seule dans sa chambre",
+"note": 15.0,
+"nn": false,
+"fav": true,
+"com": ""
+}
+],
+"imp": {
+"round": 13.8,
+"exact": 13.844,
+"rank": 54
+},
+"createdAt": 1797508854000,
+"reviewedAt": 1797508854000,
+"updatedAt": 1797508854000,
+"mbid": null
+}
+]
